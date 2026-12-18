@@ -6,7 +6,8 @@ export default function SiteFooter() {
       <Link className="brand" href="/">
         <span>G</span>emora
       </Link>
-      <p>Rare stones, thoughtfully sourced.</p>
+      <p>A sample gemstone and boutique archive.</p>
+      <Link href="/stores">Find a boutique ↗</Link>
       <Link href="/contact">Start a conversation ↗</Link>
     </footer>
   );

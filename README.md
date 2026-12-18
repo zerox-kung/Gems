@@ -6,6 +6,7 @@ A learning project for a jewelry catalog built with Next.js and SQLite.
 
 - `src/app/` - Next.js pages and API routes
 - `data/gems.json` - Primary mock gemstone data
+- `data/stores.json` - Fictional boutique locations and sample opening details
 - `data/gems.sql` - SQL seed script
 - `public/images/` - Local, illustrative collection photography
 - `backend/` - Standalone Node.js API prototype
@@ -20,6 +21,8 @@ npm run dev:secure
 ```
 
 - Website: https://gemora.local
+- Boutique directory: https://gemora.local/stores
+- Boutique profile: https://gemora.local/stores/paper-stone
 - Gem API: https://gemora.local/api/gems
 - Gem detail: https://gemora.local/api/gems/1
 
@@ -42,6 +45,7 @@ The HTTPS certificate in `certificates/` is for local development only and is mo
 ## Sample product information
 
 The gemstone catalogue is mock data for learning purposes. Cut, clarity, dimensions, treatments, and report references are examples only; they are not appraisals or independent grading reports. Collection photography is illustrative and stored locally in `public/images/`.
+Boutique names, addresses, contact details, and opening hours in `data/stores.json` are fictional sample data for this project.
 
 ## Development requirements
 

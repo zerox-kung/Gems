@@ -1,0 +1,35 @@
+[
+  {
+    "id": "paper-stone",
+    "name": "Paper & Stone",
+    "place": "Bangkok · sample location",
+    "address": "River Lane 01 · illustrative address",
+    "hours": "Wed–Sun, 11:00–18:00 · sample hours",
+    "contact": "Appointments through Gemora",
+    "image": "/images/garden-emerald.jpg",
+    "description": "A calm, light-filled room for comparing greens, soft light, and stones with a little character.",
+    "gemIds": [2, 6]
+  },
+  {
+    "id": "still-room",
+    "name": "The Still Room",
+    "place": "Old Quarter · sample location",
+    "address": "Lantern Walk 04 · illustrative address",
+    "hours": "Tue–Sat, 10:30–17:30 · sample hours",
+    "contact": "Appointments through Gemora",
+    "image": "/images/midnight-sapphire.jpg",
+    "description": "A small appointment room for slow looking, precise questions, and stones that reward a second glance.",
+    "gemIds": [1, 5]
+  },
+  {
+    "id": "common-thread",
+    "name": "Common Thread",
+    "place": "Harbour District · sample location",
+    "address": "Tide Street 12 · illustrative address",
+    "hours": "Thu–Mon, 11:00–18:30 · sample hours",
+    "contact": "Appointments through Gemora",
+    "image": "/images/rosecut-ruby.jpg",
+    "description": "A warm, relaxed setting for colour-led pieces, considered gifts, and an unhurried conversation.",
+    "gemIds": [3, 4]
+  }
+]

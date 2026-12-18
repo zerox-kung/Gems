@@ -8,6 +8,7 @@ export default function SiteHeader() {
       </Link>
       <nav aria-label="Main navigation">
         <Link href="/gems">Gallery</Link>
+        <Link href="/stores">Boutiques</Link>
         <Link href="/#story">Our story</Link>
         <Link href="/contact" className="navButton">Contact us</Link>
       </nav>
